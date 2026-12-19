@@ -1,0 +1,15 @@
+config_version=5
+[application]
+config/name="Pin City"
+run/main_scene="res://world.tscn"
+[display]
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="viewport"
+window/stretch/aspect="expand"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.01,0.03,0.05,1)
+textures/default_filters/use_nearest_mipmap_filter=false
